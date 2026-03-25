@@ -2,7 +2,7 @@
 
 Full-stack developer based in **Toronto, ON** — building AI-powered web apps with React, Next.js, TypeScript, and Python.
 
-Currently working on emotional AI at [Emotai](https://emotai.com) and building SaaS products on the side.
+Currently working on emotional AI at Emotai and building SaaS products on the side.
 
 ---
 
