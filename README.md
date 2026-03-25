@@ -37,5 +37,5 @@ Currently working on emotional AI at Emotai and building SaaS products on the si
 ## Let's connect
 
 📧 vaishnavidarji8@gmail.com  
-💼 [LinkedIn](https://linkedin.com/in/YOUR_LINKEDIN)  
+💼 [LinkedIn](https://www.linkedin.com/in/vaishnavi-parmar-060042226/)  
 🌐 Toronto, ON · Open to remote · Willing to relocate
